@@ -35,4 +35,4 @@ It helps manage medicines, stock, and purchases efficiently.
 <img width="1919" height="918" alt="image" src="https://github.com/user-attachments/assets/e113c57e-35cf-44c7-9a2c-c58c86cf63dd" />
 
 ## 👩‍💻 Author
-Rajashree
+G Rajashree
