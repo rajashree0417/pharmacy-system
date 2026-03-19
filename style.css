@@ -1,0 +1,99 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1e272e;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: #f1f2f6;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+}
+
+/* CARD STYLE */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* BUTTON LINKS */
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background: #0984e3;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #0652DD;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #6c5ce7;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* INPUT */
+input {
+    padding: 5px;
+    margin: 3px;
+}
+
+/* BUTTON */
+input[type="submit"] {
+    background: #00b894;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background: #019875;
+}
+
+/* MESSAGE */
+.message {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #2d3436;
+}
