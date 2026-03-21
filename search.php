@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Search</title>
+<title>Search Medicine</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,16 +18,16 @@
 
 <div class="card">
 
-<h2>Search Medicine</h2>
+<h2>🔍 Search Medicine</h2>
 
 <form method="POST">
-<input type="text" name="medicine" placeholder="Enter name">
+<input type="text" name="medicine" placeholder="Enter name" required>
 <input type="submit" name="search" value="Search">
 </form>
 
 <br>
 
-<table>
+<table border="1">
 
 <tr>
 <th>ID</th>
@@ -35,12 +35,17 @@
 <th>Stock</th>
 <th>Price</th>
 <th>Expiry</th>
+<th>Description</th>
+<th>Use</th>
 </tr>
 
 <?php
 if(isset($_POST['search'])){
-$res=mysqli_query($conn,"SELECT * FROM medicines WHERE name LIKE '%".$_POST['medicine']."%'");
-while($row=mysqli_fetch_assoc($res)){
+    $medicine = $_POST['medicine'];
+
+    $res = mysqli_query($conn, "SELECT * FROM medicines WHERE name LIKE '%$medicine%'");
+
+    while($row = mysqli_fetch_assoc($res)){
 ?>
 
 <tr>
@@ -49,9 +54,14 @@ while($row=mysqli_fetch_assoc($res)){
 <td><?php echo $row['stock']; ?></td>
 <td>₹<?php echo $row['price']; ?></td>
 <td><?php echo $row['expiry']; ?></td>
+<td style="max-width:200px;"><?php echo $row['description']; ?></td>
+<td style="max-width:200px;"><?php echo $row['medicine_use']; ?></td>
 </tr>
 
-<?php }} ?>
+<?php 
+    }
+}
+?>
 
 </table>
 
